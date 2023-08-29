@@ -5,18 +5,18 @@ Now that you are here's means that you're ready to create your school. Login to 
 
 After that, you need to add all your dear `Teachers`. Use the `Add Teacher` page to add Teachers to the website, and choose their `Class` if they are a `Class Teacher`. Now it's your turn to give them their credentials.
 
-Next [Preperation for Exams](exam-init.md)
+Next [Preperation for Exams](Preperation-For-Exams)
 
 ## For Teachers
-You don't need to do anything here, jump to [Managing Exams](exams.md)
+You don't need to do anything here, jump to [Managing Exams](Managing-Exams)
 
 ## For Students
 For now, there's literally no need for students to directly interact with the website, but for upcoming versions, we are thinking to add some.
 
 ---
 
-Back to [First Steps](getting-started.md)
+Back to [First Steps](First-Steps)
 
-[Index](index.md)
+[Home](Home)
 
-Next to [Preperation for Exams](exam-init.md)
+Next to [Preperation for Exams](Preperation-For-Exams)

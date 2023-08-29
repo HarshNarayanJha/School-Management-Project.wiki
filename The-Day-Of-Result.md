@@ -7,8 +7,8 @@ Give theme their results and kick them out of the school.
 
 ---
 
-Back to [Managing Exams](exams.md)
+Back to [Managing Exams](Managing-Exams)
 
-[Index](index.md)
+[Home](Home)
 
 Next to, oh wait, it's over...

@@ -5,6 +5,6 @@ First clone the repository, install all dependencies and run `python3 manage.py 
 
 ---
 
-Back to [Index](index.md)
+Back to [Home](Home)
 
-Next to [First Steps](getting-started.md)
+Next to [First Steps](First-Steps)
